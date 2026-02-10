@@ -2,6 +2,10 @@
 
 [![Package Version](https://img.shields.io/hexpm/v/roar)](https://hex.pm/packages/roar)
 [![Hex Docs](https://img.shields.io/badge/hex-docs-ffaff3)](https://hexdocs.pm/roar/)
+![Status: Experimental](https://img.shields.io/badge/status-experimental-orange)
+![Stability: Unstable](https://img.shields.io/badge/stability-unstable-red)
+
+> ⚠️ **Warning:** This project is experimental and unstable. APIs may change significantly between versions.
 
 Lightweight distributed pub/sub for Gleam on Erlang with automatic cluster synchronization.
 
